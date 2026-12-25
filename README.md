@@ -42,10 +42,10 @@ class SahilSoni:
 
 | Project | What it does | Stack |
 |---|---|---|
-| **NBFC Chat Assistant** | Role-aware conversational AI with RAG and Text-to-SQL | LangChain, Pinecone, OpenAI, LangSmith |
+| **NBFC Chat Assistant** | Role-aware LLM assistant with RAG, tool calling and Text-to-SQL, plus LoRA fine-tuning and guardrails | LangChain, OpenAI, Ollama, LoRA, Pinecone, LangSmith |
 | **TrackPack** | Inventory and order management with QR traceability | FastAPI, PostgreSQL, MongoDB, WebSockets |
-| **Sales Operations Portal** | CRM with multi-role dashboards and automated lead distribution | React, TypeScript, FastAPI, n8n |
-| **Recruitect** | Hiring process automation | Python, Automation |
+| **Sales Operations Portal** | CRM with an OpenAI LLM integration, n8n lead-assignment workflows and real-time agronomy suggestions | OpenAI LLM, n8n, React, TypeScript, FastAPI |
+| **Recruitect** | Hiring automation that uses NLP, TF-IDF and XGBoost, cutting workforce effort by 80% | Python, NLP, TF-IDF, XGBoost |
 
 ---
 
