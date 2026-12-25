@@ -31,7 +31,7 @@
 ```python
 class SahilSoni:
     role     = "AI/ML Full Stack Developer"
-    location = "Bhopal, India"
+    location = "Gandhinagar, India"
     focus    = ["Generative AI", "RAG", "LLM Apps", "Machine Learning"]
     motto    = "Always curious, always learning"
 ```
