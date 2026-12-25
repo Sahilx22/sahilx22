@@ -38,24 +38,6 @@ class SahilSoni:
 
 ---
 
-### `> cat rag_pipeline.mmd`
-
-How a question travels through a role-aware AI assistant I built:
-
-```mermaid
-flowchart LR
-    Q([User question]) --> G{Guardrails}
-    G --> R{Role-based access}
-    R --> A[LangChain agent]
-    A -->|documents| V[(Pinecone RAG)]
-    A -->|internal data| S[(Text-to-SQL)]
-    V --> O([Answer])
-    S --> O
-    A -.-> L[LangSmith tracing and evals]
-```
-
----
-
 ### `> ls ./projects`
 
 | Project | What it does | Stack |
@@ -100,8 +82,6 @@ skills/
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sahilx22&theme=github_dark" width="100%" alt="Profile summary" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sahilx22&theme=github_dark" width="49%" alt="Repositories per language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sahilx22&theme=github_dark" width="49%" alt="Most committed languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=sahilx22&theme=github-dark-blue&hide_border=true" width="70%" alt="Contribution streak" />
 </div>
